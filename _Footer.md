@@ -1,0 +1,1 @@
+&copy; 2018 - jseidl.at | Version: 1.0.0 - Docs-Version: 1.0.0
